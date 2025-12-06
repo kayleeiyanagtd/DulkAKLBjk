@@ -1,0 +1,16 @@
+import random
+
+def generate_random_number():
+    return random.randint(1, 100)
+
+def check_even_or_odd(num):
+    if num % 2 == 0:
+        return "Even"
+    else:
+        return "Odd"
+
+random_number = generate_random_number()
+result = check_even_or_odd(random_number)
+
+print("Random number: ", random_number)
+print("Result: ", result)
